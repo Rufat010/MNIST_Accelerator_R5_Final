@@ -1,0 +1,119 @@
+#-----------------------------------------------------------
+# xsim v2023.2 (64-bit)
+# SW Build 4029153 on Fri Oct 13 20:14:34 MDT 2023
+# IP Build 4028589 on Sat Oct 14 00:45:43 MDT 2023
+# SharedData Build 4025554 on Tue Oct 10 17:18:54 MDT 2023
+# Start of session at: Tue Dec  1 21:57:07 2026
+# Process ID: 8988
+# Current directory: C:/Users/ridva/Desktop/rufat_fpga/MNIST_Accelerator-R5-READY/MNIST_Accelerator-R5/r5_run_fast/run
+# Command line: xsim.exe -log r5_xsim.log -mode tcl -source {xsim.dir/r5_snapshot/xsim_script.tcl}
+# Log file: C:/Users/ridva/Desktop/rufat_fpga/MNIST_Accelerator-R5-READY/MNIST_Accelerator-R5/r5_run_fast/run/r5_xsim.log
+# Journal file: C:/Users/ridva/Desktop/rufat_fpga/MNIST_Accelerator-R5-READY/MNIST_Accelerator-R5/r5_run_fast/run\xsim.jou
+# Running On: Ridvan_ItiliDev, OS: Windows, CPU Frequency: 2688 MHz, CPU Physical cores: 12, Host memory: 16573 MB
+#-----------------------------------------------------------
+source xsim.dir/r5_snapshot/xsim_script.tcl
+# xsim {r5_snapshot} -autoloadwcfg -runall
+Time resolution is 1 ps
+run -all
+Note: Starting inference for image 0
+Time: 56 ns  Iteration: 0  Process: /top_tb/stimulus  File: C:/Users/ridva/Desktop/rufat_fpga/MNIST_Accelerator-R5-READY/MNIST_Accelerator-R5/sim_1/new/top_tb.vhd
+Note: R5 PASS: image 0 predicted=7 golden=7 true-label match='1'
+Time: 255886 ns  Iteration: 0  Process: /top_tb/stimulus  File: C:/Users/ridva/Desktop/rufat_fpga/MNIST_Accelerator-R5-READY/MNIST_Accelerator-R5/sim_1/new/top_tb.vhd
+Note: R5 PASS: image 0 hidden values 64/64 and logits 10/10
+Time: 255895 ns  Iteration: 1  Process: /top_tb/u0/r5_monitor  File: C:/Users/ridva/Desktop/rufat_fpga/MNIST_Accelerator-R5-READY/MNIST_Accelerator-R5/sim_1/r5/top_r5_sim.vhd
+Note: R5 LATENCY: image 0 start-to-output cycles = 25557
+Time: 255895 ns  Iteration: 1  Process: /top_tb/u0/r5_monitor  File: C:/Users/ridva/Desktop/rufat_fpga/MNIST_Accelerator-R5-READY/MNIST_Accelerator-R5/sim_1/r5/top_r5_sim.vhd
+Note: Starting inference for image 1
+Time: 255906 ns  Iteration: 0  Process: /top_tb/stimulus  File: C:/Users/ridva/Desktop/rufat_fpga/MNIST_Accelerator-R5-READY/MNIST_Accelerator-R5/sim_1/new/top_tb.vhd
+Note: R5 PASS: image 1 predicted=2 golden=2 true-label match='1'
+Time: 511726 ns  Iteration: 0  Process: /top_tb/stimulus  File: C:/Users/ridva/Desktop/rufat_fpga/MNIST_Accelerator-R5-READY/MNIST_Accelerator-R5/sim_1/new/top_tb.vhd
+Note: R5 LATENCY: image 1 start-to-output cycles = 25557
+Time: 511735 ns  Iteration: 1  Process: /top_tb/u0/r5_monitor  File: C:/Users/ridva/Desktop/rufat_fpga/MNIST_Accelerator-R5-READY/MNIST_Accelerator-R5/sim_1/r5/top_r5_sim.vhd
+Note: Starting inference for image 2
+Time: 511746 ns  Iteration: 0  Process: /top_tb/stimulus  File: C:/Users/ridva/Desktop/rufat_fpga/MNIST_Accelerator-R5-READY/MNIST_Accelerator-R5/sim_1/new/top_tb.vhd
+Note: R5 PASS: image 2 predicted=1 golden=1 true-label match='1'
+Time: 767566 ns  Iteration: 0  Process: /top_tb/stimulus  File: C:/Users/ridva/Desktop/rufat_fpga/MNIST_Accelerator-R5-READY/MNIST_Accelerator-R5/sim_1/new/top_tb.vhd
+Note: R5 LATENCY: image 2 start-to-output cycles = 25557
+Time: 767575 ns  Iteration: 1  Process: /top_tb/u0/r5_monitor  File: C:/Users/ridva/Desktop/rufat_fpga/MNIST_Accelerator-R5-READY/MNIST_Accelerator-R5/sim_1/r5/top_r5_sim.vhd
+Note: Starting inference for image 3
+Time: 767586 ns  Iteration: 0  Process: /top_tb/stimulus  File: C:/Users/ridva/Desktop/rufat_fpga/MNIST_Accelerator-R5-READY/MNIST_Accelerator-R5/sim_1/new/top_tb.vhd
+Note: R5 PASS: image 3 predicted=0 golden=0 true-label match='1'
+Time: 1023406 ns  Iteration: 0  Process: /top_tb/stimulus  File: C:/Users/ridva/Desktop/rufat_fpga/MNIST_Accelerator-R5-READY/MNIST_Accelerator-R5/sim_1/new/top_tb.vhd
+Note: R5 LATENCY: image 3 start-to-output cycles = 25557
+Time: 1023415 ns  Iteration: 1  Process: /top_tb/u0/r5_monitor  File: C:/Users/ridva/Desktop/rufat_fpga/MNIST_Accelerator-R5-READY/MNIST_Accelerator-R5/sim_1/r5/top_r5_sim.vhd
+Note: Starting inference for image 4
+Time: 1023426 ns  Iteration: 0  Process: /top_tb/stimulus  File: C:/Users/ridva/Desktop/rufat_fpga/MNIST_Accelerator-R5-READY/MNIST_Accelerator-R5/sim_1/new/top_tb.vhd
+Note: R5 PASS: image 4 predicted=4 golden=4 true-label match='1'
+Time: 1279246 ns  Iteration: 0  Process: /top_tb/stimulus  File: C:/Users/ridva/Desktop/rufat_fpga/MNIST_Accelerator-R5-READY/MNIST_Accelerator-R5/sim_1/new/top_tb.vhd
+Note: R5 LATENCY: image 4 start-to-output cycles = 25557
+Time: 1279255 ns  Iteration: 1  Process: /top_tb/u0/r5_monitor  File: C:/Users/ridva/Desktop/rufat_fpga/MNIST_Accelerator-R5-READY/MNIST_Accelerator-R5/sim_1/r5/top_r5_sim.vhd
+Note: Starting inference for image 5
+Time: 1279266 ns  Iteration: 0  Process: /top_tb/stimulus  File: C:/Users/ridva/Desktop/rufat_fpga/MNIST_Accelerator-R5-READY/MNIST_Accelerator-R5/sim_1/new/top_tb.vhd
+Note: R5 PASS: image 5 predicted=1 golden=1 true-label match='1'
+Time: 1535086 ns  Iteration: 0  Process: /top_tb/stimulus  File: C:/Users/ridva/Desktop/rufat_fpga/MNIST_Accelerator-R5-READY/MNIST_Accelerator-R5/sim_1/new/top_tb.vhd
+Note: R5 LATENCY: image 5 start-to-output cycles = 25557
+Time: 1535095 ns  Iteration: 1  Process: /top_tb/u0/r5_monitor  File: C:/Users/ridva/Desktop/rufat_fpga/MNIST_Accelerator-R5-READY/MNIST_Accelerator-R5/sim_1/r5/top_r5_sim.vhd
+Note: Starting inference for image 6
+Time: 1535106 ns  Iteration: 0  Process: /top_tb/stimulus  File: C:/Users/ridva/Desktop/rufat_fpga/MNIST_Accelerator-R5-READY/MNIST_Accelerator-R5/sim_1/new/top_tb.vhd
+Note: R5 PASS: image 6 predicted=4 golden=4 true-label match='1'
+Time: 1790926 ns  Iteration: 0  Process: /top_tb/stimulus  File: C:/Users/ridva/Desktop/rufat_fpga/MNIST_Accelerator-R5-READY/MNIST_Accelerator-R5/sim_1/new/top_tb.vhd
+Note: R5 LATENCY: image 6 start-to-output cycles = 25557
+Time: 1790935 ns  Iteration: 1  Process: /top_tb/u0/r5_monitor  File: C:/Users/ridva/Desktop/rufat_fpga/MNIST_Accelerator-R5-READY/MNIST_Accelerator-R5/sim_1/r5/top_r5_sim.vhd
+Note: Starting inference for image 7
+Time: 1790946 ns  Iteration: 0  Process: /top_tb/stimulus  File: C:/Users/ridva/Desktop/rufat_fpga/MNIST_Accelerator-R5-READY/MNIST_Accelerator-R5/sim_1/new/top_tb.vhd
+Note: R5 PASS: image 7 predicted=9 golden=9 true-label match='1'
+Time: 2046766 ns  Iteration: 0  Process: /top_tb/stimulus  File: C:/Users/ridva/Desktop/rufat_fpga/MNIST_Accelerator-R5-READY/MNIST_Accelerator-R5/sim_1/new/top_tb.vhd
+Note: R5 LATENCY: image 7 start-to-output cycles = 25557
+Time: 2046775 ns  Iteration: 1  Process: /top_tb/u0/r5_monitor  File: C:/Users/ridva/Desktop/rufat_fpga/MNIST_Accelerator-R5-READY/MNIST_Accelerator-R5/sim_1/r5/top_r5_sim.vhd
+Note: Starting inference for image 8
+Time: 2046786 ns  Iteration: 0  Process: /top_tb/stimulus  File: C:/Users/ridva/Desktop/rufat_fpga/MNIST_Accelerator-R5-READY/MNIST_Accelerator-R5/sim_1/new/top_tb.vhd
+Note: R5 PASS: image 8 predicted=5 golden=5 true-label match='1'
+Time: 2302606 ns  Iteration: 0  Process: /top_tb/stimulus  File: C:/Users/ridva/Desktop/rufat_fpga/MNIST_Accelerator-R5-READY/MNIST_Accelerator-R5/sim_1/new/top_tb.vhd
+Note: R5 LATENCY: image 8 start-to-output cycles = 25557
+Time: 2302615 ns  Iteration: 1  Process: /top_tb/u0/r5_monitor  File: C:/Users/ridva/Desktop/rufat_fpga/MNIST_Accelerator-R5-READY/MNIST_Accelerator-R5/sim_1/r5/top_r5_sim.vhd
+Note: Starting inference for image 9
+Time: 2302626 ns  Iteration: 0  Process: /top_tb/stimulus  File: C:/Users/ridva/Desktop/rufat_fpga/MNIST_Accelerator-R5-READY/MNIST_Accelerator-R5/sim_1/new/top_tb.vhd
+Note: R5 PASS: image 9 predicted=9 golden=9 true-label match='1'
+Time: 2558446 ns  Iteration: 0  Process: /top_tb/stimulus  File: C:/Users/ridva/Desktop/rufat_fpga/MNIST_Accelerator-R5-READY/MNIST_Accelerator-R5/sim_1/new/top_tb.vhd
+Note: R5 LATENCY: image 9 start-to-output cycles = 25557
+Time: 2558455 ns  Iteration: 1  Process: /top_tb/u0/r5_monitor  File: C:/Users/ridva/Desktop/rufat_fpga/MNIST_Accelerator-R5-READY/MNIST_Accelerator-R5/sim_1/r5/top_r5_sim.vhd
+Note: Starting inference for image 10
+Time: 2558466 ns  Iteration: 0  Process: /top_tb/stimulus  File: C:/Users/ridva/Desktop/rufat_fpga/MNIST_Accelerator-R5-READY/MNIST_Accelerator-R5/sim_1/new/top_tb.vhd
+Note: R5 PASS: image 10 predicted=0 golden=0 true-label match='1'
+Time: 2814286 ns  Iteration: 0  Process: /top_tb/stimulus  File: C:/Users/ridva/Desktop/rufat_fpga/MNIST_Accelerator-R5-READY/MNIST_Accelerator-R5/sim_1/new/top_tb.vhd
+Note: R5 LATENCY: image 10 start-to-output cycles = 25557
+Time: 2814295 ns  Iteration: 1  Process: /top_tb/u0/r5_monitor  File: C:/Users/ridva/Desktop/rufat_fpga/MNIST_Accelerator-R5-READY/MNIST_Accelerator-R5/sim_1/r5/top_r5_sim.vhd
+Note: Starting inference for image 11
+Time: 2814306 ns  Iteration: 0  Process: /top_tb/stimulus  File: C:/Users/ridva/Desktop/rufat_fpga/MNIST_Accelerator-R5-READY/MNIST_Accelerator-R5/sim_1/new/top_tb.vhd
+Note: R5 PASS: image 11 predicted=6 golden=6 true-label match='1'
+Time: 3070126 ns  Iteration: 0  Process: /top_tb/stimulus  File: C:/Users/ridva/Desktop/rufat_fpga/MNIST_Accelerator-R5-READY/MNIST_Accelerator-R5/sim_1/new/top_tb.vhd
+Note: R5 LATENCY: image 11 start-to-output cycles = 25557
+Time: 3070135 ns  Iteration: 1  Process: /top_tb/u0/r5_monitor  File: C:/Users/ridva/Desktop/rufat_fpga/MNIST_Accelerator-R5-READY/MNIST_Accelerator-R5/sim_1/r5/top_r5_sim.vhd
+Note: Starting inference for image 12
+Time: 3070146 ns  Iteration: 0  Process: /top_tb/stimulus  File: C:/Users/ridva/Desktop/rufat_fpga/MNIST_Accelerator-R5-READY/MNIST_Accelerator-R5/sim_1/new/top_tb.vhd
+Note: R5 PASS: image 12 predicted=9 golden=9 true-label match='1'
+Time: 3325966 ns  Iteration: 0  Process: /top_tb/stimulus  File: C:/Users/ridva/Desktop/rufat_fpga/MNIST_Accelerator-R5-READY/MNIST_Accelerator-R5/sim_1/new/top_tb.vhd
+Note: R5 LATENCY: image 12 start-to-output cycles = 25557
+Time: 3325975 ns  Iteration: 1  Process: /top_tb/u0/r5_monitor  File: C:/Users/ridva/Desktop/rufat_fpga/MNIST_Accelerator-R5-READY/MNIST_Accelerator-R5/sim_1/r5/top_r5_sim.vhd
+Note: Starting inference for image 13
+Time: 3325986 ns  Iteration: 0  Process: /top_tb/stimulus  File: C:/Users/ridva/Desktop/rufat_fpga/MNIST_Accelerator-R5-READY/MNIST_Accelerator-R5/sim_1/new/top_tb.vhd
+Note: R5 PASS: image 13 predicted=0 golden=0 true-label match='1'
+Time: 3581806 ns  Iteration: 0  Process: /top_tb/stimulus  File: C:/Users/ridva/Desktop/rufat_fpga/MNIST_Accelerator-R5-READY/MNIST_Accelerator-R5/sim_1/new/top_tb.vhd
+Note: R5 LATENCY: image 13 start-to-output cycles = 25557
+Time: 3581815 ns  Iteration: 1  Process: /top_tb/u0/r5_monitor  File: C:/Users/ridva/Desktop/rufat_fpga/MNIST_Accelerator-R5-READY/MNIST_Accelerator-R5/sim_1/r5/top_r5_sim.vhd
+Note: Starting inference for image 14
+Time: 3581826 ns  Iteration: 0  Process: /top_tb/stimulus  File: C:/Users/ridva/Desktop/rufat_fpga/MNIST_Accelerator-R5-READY/MNIST_Accelerator-R5/sim_1/new/top_tb.vhd
+Note: R5 PASS: image 14 predicted=1 golden=1 true-label match='1'
+Time: 3837646 ns  Iteration: 0  Process: /top_tb/stimulus  File: C:/Users/ridva/Desktop/rufat_fpga/MNIST_Accelerator-R5-READY/MNIST_Accelerator-R5/sim_1/new/top_tb.vhd
+Note: R5 LATENCY: image 14 start-to-output cycles = 25557
+Time: 3837655 ns  Iteration: 1  Process: /top_tb/u0/r5_monitor  File: C:/Users/ridva/Desktop/rufat_fpga/MNIST_Accelerator-R5-READY/MNIST_Accelerator-R5/sim_1/r5/top_r5_sim.vhd
+Note: Starting inference for image 15
+Time: 3837666 ns  Iteration: 0  Process: /top_tb/stimulus  File: C:/Users/ridva/Desktop/rufat_fpga/MNIST_Accelerator-R5-READY/MNIST_Accelerator-R5/sim_1/new/top_tb.vhd
+Note: R5 PASS: image 15 predicted=5 golden=5 true-label match='1'
+Time: 4093486 ns  Iteration: 0  Process: /top_tb/stimulus  File: C:/Users/ridva/Desktop/rufat_fpga/MNIST_Accelerator-R5-READY/MNIST_Accelerator-R5/sim_1/new/top_tb.vhd
+Note: R5 LATENCY: image 15 start-to-output cycles = 25557
+Time: 4093495 ns  Iteration: 1  Process: /top_tb/u0/r5_monitor  File: C:/Users/ridva/Desktop/rufat_fpga/MNIST_Accelerator-R5-READY/MNIST_Accelerator-R5/sim_1/r5/top_r5_sim.vhd
+Note: R5 PASS: 16/16 golden predictions
+Time: 4093506 ns  Iteration: 0  Process: /top_tb/stimulus  File: C:/Users/ridva/Desktop/rufat_fpga/MNIST_Accelerator-R5-READY/MNIST_Accelerator-R5/sim_1/new/top_tb.vhd
+exit
+INFO: [Common 17-206] Exiting xsim at Tue Dec  1 21:57:12 2026...

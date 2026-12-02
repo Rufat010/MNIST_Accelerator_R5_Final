@@ -1,0 +1,35 @@
+R5 TEST PACKAGE — based on the uploaded November 20 repository snapshot.
+
+1. Extract the ZIP to a NEW directory; keep your teammate's current project intact.
+2. Open Vivado 2023.2 Command Prompt (not Vitis HLS).
+3. cd /d C:\Users\ridva\Desktop\rufat_fpga\MNIST_Accelerator-R5
+   RUN_R5.bat
+   (Adjust the path if extracted elsewhere.)
+4. The default run uses the original datapath and a simulation-only shortened
+   debounce counter (N=3 instead of 20). RUN_R5.bat full tests the original
+   debounce counter with the same 16 images, but takes much longer.
+5. Expected success markers (NOT preverified RTL output):
+   R5 PASS: image 0 hidden values 64/64 and logits 10/10
+   R5 PASS: 16/16 golden predictions
+   R5 ALL CHECKS PASSED
+   Log: r5_run_fast/run/r5_xsim.log (or r5_run_full/run/r5_xsim.log).
+   Each inference also prints start-to-output cycles (excludes debounce).
+
+Files:
+- sim_1/new/top_tb.vhd: existing testbench replacement.
+- sim_1/r5/: simulation-only instrumented copy of original top, monitor, golden
+  package and shortened debouncer. Never add the copies as synthesis sources.
+- scripts/generate_r5_golden.py: reproducible reference from supplied ROMs.
+- scripts/prepare_r5_sim.py: rebuild simulation copies from original HDL.
+- golden/: prediction CSV and image 0 intermediate reference values.
+- R5_REPORT_SECTION.md: report subsection draft; actual XSim result pending.
+
+The supplied repository did not contain the official generated golden CSV or
+intermediate files; these were independently calculated from its exact ROMs.
+The previous Work chat's files are not present in this conversation; this package
+is based on the uploaded original repository, not a later partner revision.
+If merging with newer code, check that the probed signals still have the same
+meaning, then rerun both Python scripts and the simulation. Production HDL and
+ROMs in sources_1, plus constraints, are byte-for-byte unchanged.
+No Python is needed to run the pre-generated test package. Python 3 is needed
+only to regenerate references and simulation copies after source changes.
